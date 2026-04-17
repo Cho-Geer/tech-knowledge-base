@@ -1,0 +1,140 @@
+{
+  "categories": [
+    {
+      "id": "backend",
+      "name": "后端开发",
+      "description": "服务器端开发技术",
+      "subcategories": [
+        {
+          "id": "backend.nestjs",
+          "name": "NestJS",
+          "description": "Node.js 企业级框架",
+          "tags": ["nodejs", "typescript", "framework"]
+        },
+        {
+          "id": "backend.python",
+          "name": "Python",
+          "description": "Python 后端开发",
+          "tags": ["python", "fastapi", "django", "flask"]
+        },
+        {
+          "id": "backend.go",
+          "name": "Go",
+          "description": "Go 语言开发",
+          "tags": ["go", "golang", "gin", "echo"]
+        },
+        {
+          "id": "backend.database",
+          "name": "数据库",
+          "description": "数据库设计与优化",
+          "tags": ["postgresql", "mysql", "mongodb", "redis", "prisma"]
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "name": "前端开发",
+      "description": "客户端开发技术",
+      "subcategories": [
+        {
+          "id": "frontend.react",
+          "name": "React",
+          "description": "React 生态系统",
+          "tags": ["react", "nextjs", "hooks", "redux"]
+        },
+        {
+          "id": "frontend.vue",
+          "name": "Vue",
+          "description": "Vue.js 生态系统",
+          "tags": ["vue", "vue3", "pinia", "nuxt"]
+        },
+        {
+          "id": "frontend.angular",
+          "name": "Angular",
+          "description": "Angular 框架",
+          "tags": ["angular", "typescript", "rxjs"]
+        }
+      ]
+    },
+    {
+      "id": "devops",
+      "name": "DevOps",
+      "description": "运维与部署",
+      "subcategories": [
+        {
+          "id": "devops.docker",
+          "name": "Docker",
+          "description": "容器化技术",
+          "tags": ["docker", "container", "docker-compose"]
+        },
+        {
+          "id": "devops.kubernetes",
+          "name": "Kubernetes",
+          "description": "容器编排",
+          "tags": ["kubernetes", "k8s", "helm"]
+        },
+        {
+          "id": "devops.cicd",
+          "name": "CI/CD",
+          "description": "持续集成/持续部署",
+          "tags": ["github-actions", "gitlab-ci", "jenkins"]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "人工智能",
+      "description": "AI 相关技术",
+      "subcategories": [
+        {
+          "id": "ai.llm",
+          "name": "大语言模型",
+          "description": "LLM 应用开发",
+          "tags": ["llm", "openai", "claude", "gpt"]
+        },
+        {
+          "id": "ai.rag",
+          "name": "RAG",
+          "description": "检索增强生成",
+          "tags": ["rag", "embedding", "vector-db"]
+        },
+        {
+          "id": "ai.prompt-engineering",
+          "name": "提示工程",
+          "description": "Prompt 设计与优化",
+          "tags": ["prompt", "prompt-engineering"]
+        }
+      ]
+    },
+    {
+      "id": "architecture",
+      "name": "架构设计",
+      "description": "系统架构与设计模式",
+      "subcategories": [
+        {
+          "id": "architecture.microservices",
+          "name": "微服务",
+          "description": "微服务架构",
+          "tags": ["microservices", "service-mesh", "grpc"]
+        },
+        {
+          "id": "architecture.ddd",
+          "name": "DDD",
+          "description": "领域驱动设计",
+          "tags": ["ddd", "domain-driven-design", "cqrs"]
+        },
+        {
+          "id": "architecture.system-design",
+          "name": "系统设计",
+          "description": "分布式系统设计",
+          "tags": ["system-design", "distributed-systems"]
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "created": "2025-04-18",
+    "updated": "2025-04-18"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-04-18T02:04:42.278215",
+  "total_documents": 2,
+  "categories": {
+    "backend/nestjs": [
+      "nestjs-exception-filter"
+    ],
+    "ai/rag": [
+      "rag-embedding-models"
+    ]
+  },
+  "tags": {
+    "error-handling": [
+      "nestjs-exception-filter"
+    ],
+    "exception-filter": [
+      "nestjs-exception-filter"
+    ],
+    "logging": [
+      "nestjs-exception-filter"
+    ],
+    "http": [
+      "nestjs-exception-filter"
+    ],
+    "embedding": [
+      "rag-embedding-models"
+    ],
+    "vector": [
+      "rag-embedding-models"
+    ],
+    "rag": [
+      "rag-embedding-models"
+    ],
+    "llm": [
+      "rag-embedding-models"
+    ],
+    "model-selection": [
+      "rag-embedding-models"
+    ]
+  },
+  "documents": {
+    "nestjs-exception-filter": {
+      "id": "nestjs-exception-filter",
+      "title": "NestJS 全局异常过滤器最佳实践",
+      "category": "backend/nestjs",
+      "tags": [
+        "error-handling",
+        "exception-filter",
+        "logging",
+        "http"
+      ],
+      "difficulty": "intermediate",
+      "path": "knowledge\\backend\\nestjs\\exception-filter.md",
+      "created": "2025-04-18",
+      "updated": "2025-04-18",
+      "related": [
+        "nestjs-interceptor",
+        "winston-logger",
+        "http-status-codes"
+      ],
+      "file_size": 4278,
+      "summary": "# NestJS 全局异常过滤器\n\n## 适用场景\n\n- 需要统一处理所有 HTTP 异常\n- 希望自定义错误响应格式\n- 需要记录错误日志并追踪\n- 生产环境需要隐藏敏感错误信息\n\n## 核心内容\n\n### 基础异常过滤器\n\n```typescript\nimport {\n  ExceptionFilter,\n  Catch,\n  ArgumentsHost,\n  HttpException,\n  HttpStatus,\n} from '@nestjs/common';\nimport { Request, Response } from 'express';\n\n@Catch()\nexport class AllExceptionsFilter implements ExceptionFilter {\n  catch(exception: unknown, host: ArgumentsHost): void {\n    const ctx = host.switchToHttp();\n    const response = ctx.getResponse<Response>();\n ..."
+    },
+    "rag-embedding-models": {
+      "id": "rag-embedding-models",
+      "title": "RAG 嵌入模型选型指南",
+      "category": "ai/rag",
+      "tags": [
+        "embedding",
+        "vector",
+        "rag",
+        "llm",
+        "model-selection"
+      ],
+      "difficulty": "intermediate",
+      "path": "knowledge\\ai\\rag\\embedding-models.md",
+      "created": "2025-04-18",
+      "updated": "2025-04-18",
+      "related": [
+        "vector-databases",
+        "rag-architecture",
+        "text-chunking"
+      ],
+      "file_size": 4177,
+      "summary": "# RAG 嵌入模型选型指南\n\n## 适用场景\n\n- 构建 RAG（检索增强生成）系统\n- 需要选择文本嵌入模型\n- 比较不同模型的性能与成本\n- 多语言场景下的模型选择\n\n## 核心内容\n\n### 主流嵌入模型对比\n\n| 模型 | 维度 | 上下文长度 | 特点 | 适用场景 |\n|------|------|-----------|------|----------|\n| **text-embedding-3-small** | 1536 | 8192 | OpenAI 出品，性价比高 | 通用场景，成本敏感 |\n| **text-embedding-3-large** | 3072 | 8192 | 最高性能 | 高精度要求 |\n| **text-embedding-ada-002** | 1536 | 8192 | 旧版，不推荐新项目使用 | 维护旧系统 |\n| **BGE-M3** | 1024 | 8192 | 开源，多语言支持好 | 中文场景，离线部署 |\n| **E5-Mistral** | 4096 | 32768 | 长文本支持 | 长文档处理 |\n| **GTE-..."
+    }
+  }
+}
