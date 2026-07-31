@@ -1,18 +1,18 @@
 # Tech Knowledge Base
 
-个人 IT 技术知识库，支持 RAG 检索和 Agent 调用。
+個人向けのIT技術ナレッジベースです。RAG検索とエージェント呼び出しに対応しています。
 
-## 目录结构
+## ディレクトリ構成
 
 ```
 tech-knowledge-base/
-├── knowledge/              # 知识文档（核心）
-│   ├── backend/            # 后端技术
-│   │   ├── nestjs/         # NestJS 框架
+├── knowledge/              # ナレッジドキュメント（コア）
+│   ├── backend/            # バックエンド技術
+│   │   ├── nestjs/         # NestJSフレームワーク
 │   │   ├── python/         # Python
-│   │   ├── go/             # Go 语言
-│   │   └── database/       # 数据库
-│   ├── frontend/           # 前端技术
+│   │   ├── go/             # Go言語
+│   │   └── database/       # データベース
+│   ├── frontend/           # フロントエンド技術
 │   │   ├── react/          # React
 │   │   ├── vue/            # Vue.js
 │   │   └── angular/        # Angular
@@ -20,34 +20,34 @@ tech-knowledge-base/
 │   │   ├── docker/         # Docker
 │   │   ├── kubernetes/     # Kubernetes
 │   │   └── cicd/           # CI/CD
-│   ├── ai/                 # 人工智能
-│   │   ├── llm/            # 大语言模型
-│   │   ├── rag/            # RAG 技术
-│   │   └── prompt-engineering/  # 提示工程
-│   └── architecture/       # 架构设计
-│       ├── microservices/  # 微服务
-│       ├── ddd/            # 领域驱动设计
-│       └── system-design/  # 系统设计
-├── .rag/                   # RAG 系统（本地生成）
-│   ├── vector_db/          # 向量数据库
-│   └── index.json          # 索引映射
-├── scripts/                # 工具脚本
-│   ├── build_index.py      # 构建向量索引
-│   └── search.py           # 本地检索
+│   ├── ai/                 # 人工知能
+│   │   ├── llm/            # 大規模言語モデル
+│   │   ├── rag/            # RAG技術
+│   │   └── prompt-engineering/  # プロンプトエンジニアリング
+│   └── architecture/       # アーキテクチャ設計
+│       ├── microservices/  # マイクロサービス
+│       ├── ddd/            # ドメイン駆動設計
+│       └── system-design/  # システム設計
+├── .rag/                   # RAGシステム（ローカル生成）
+│   ├── vector_db/          # ベクターデータベース
+│   └── index.json          # インデックスマッピング
+├── scripts/                # ユーティリティスクリプト
+│   ├── build_index.py      # ベクターインデックスの構築
+│   └── search.py           # ローカル検索
 ├── skill/                  # Agent Skill
 │   └── tech-knowledge-base/
 │       └── SKILL.md
-└── docs/                   # GitHub Pages 站点
+└── docs/                   # GitHub Pagesサイト
 ```
 
-## 文档模板
+## ドキュメントテンプレート
 
-每个知识条目使用以下模板：
+各ナレッジエントリは以下のテンプレートを使用します。
 
 ```markdown
 ---
 id: "unique-id"
-title: "标题"
+title: "タイトル"
 category: "backend/nestjs"
 tags: ["tag1", "tag2"]
 difficulty: "beginner|intermediate|advanced"
@@ -56,49 +56,57 @@ updated: "2025-04-18"
 related: ["related-id-1", "related-id-2"]
 ---
 
-# 标题
+# タイトル
 
-## 适用场景
+## 適用シーン
 
-## 核心内容
+## コア内容
 
-## 关键要点
+## 重要ポイント
 
-## 常见坑点
+## よくある落とし穴
 
-## 延伸阅读
+## 参考文献
 ```
 
-## RAG 检索
+## RAG検索
 
-### 构建索引
+### インデックスの構築
 
 ```bash
 python scripts/build_index.py
 ```
 
-### 搜索知识
+### ナレッジ検索
 
 ```bash
-python scripts/search.py "你的问题"
+python scripts/search.py "検索したい内容"
 ```
 
-## Agent 调用
+## エージェント呼び出し
 
-Agent 会自动识别技术问题并查询本知识库。
+エージェントは技術的な質問を自動認識し、本ナレッジベースを検索します。
 
-手动调用：
-- `"查询知识库: NestJS 异常处理"`
-- `"根据知识库，推荐最佳实践"`
+手動呼び出し：
+- `"ナレッジベースを検索：NestJSの例外処理"`
+- `"ナレッジベースに基づき、ベストプラクティスを推薦"`
 
-## 同步到 GitHub
+## GitHubへの同期
 
 ```bash
 git add .
-git commit -m "更新知识库"
+git commit -m "ナレッジベースを更新"
 git push origin main
 ```
 
-## 许可证
+## ライセンス
 
 MIT
+
+---
+
+## 他言語版
+
+- [日本語版 (README.md)](README.md)
+- [English (README.en.md)](README.en.md)
+- [中文版 (README.zh.md)](README.zh.md)
